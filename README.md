@@ -42,7 +42,7 @@ https://twaske2-dotcom.github.io/tejas-portfolio/
 
 ### C. Design Features
 
-- Dark theme with purple accents
+- Light "Sunrise" theme: white and peach background with amber accents
 - Responsive layout for desktop, tablet and mobile
 - Sticky navigation bar with active-section highlight
 - Smooth scrolling and hover animations
