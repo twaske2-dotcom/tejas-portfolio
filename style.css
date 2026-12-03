@@ -1919,3 +1919,14 @@ footer {
 .nexora-layout {
     align-items: center;
 }
+
+.conference-footer .ieee-link {
+    color: #a78bfa;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.conference-footer .ieee-link:hover {
+    color: #c4b5fd;
+}
