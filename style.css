@@ -340,7 +340,7 @@ img {
 
 .photo-frame {
     width: 350px;
-    height: 440px;
+    height: 467px;
 
     position: relative;
     z-index: 2;
@@ -1711,7 +1711,7 @@ footer {
 
     .photo-frame {
         width: 290px;
-        height: 370px;
+        height: 387px;
     }
 
     .photo-glow {
